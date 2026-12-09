@@ -17,7 +17,11 @@ the understatement and the scale collide in the last two words. The
 
 import os
 
-ENTRY = "small refactor: renamed one variable; it had 213 friends"
+# One renamed variable (1 file) plus its 213 friends: the 214 files the brief counts.
+_PREFIX = "small refactor: renamed one variable;"
+_PUNCH = " it had 213 friends"
+
+ENTRY = _PREFIX + _PUNCH
 
 
 def write_entry() -> str:
